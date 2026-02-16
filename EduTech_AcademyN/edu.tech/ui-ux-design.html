@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI/UX Design Principles | EduTech Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url('EduTech_Academy/uiux-banner.jpg') center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .section-title {
+      margin-top: 60px;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>UI/UX Design Principles</h1>
+      <p class="lead">Design intuitive, user-centered experiences with modern tools and techniques.</p>
+      <a href="#enroll" class="btn btn-light btn-lg mt-3">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark"
+    style="background: url('images/nav-bg.jpg') no-repeat center center; background-size: cover;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">EduTech Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Course Overview -->
+  <section class="container">
+    <h2 class="section-title">Course Overview</h2>
+    <p>This course introduces the core principles of UI (User Interface) and UX (User Experience) design. You'll learn how to create wireframes, design prototypes, and apply usability testing to build interfaces that are both beautiful and functional.</p>
+    <ul>
+      <li>Understand design thinking and user-centered design</li>
+      <li>Use tools like Figma, Adobe XD, and Canva</li>
+      <li>Create wireframes, mockups, and interactive prototypes</li>
+      <li>Apply usability testing and accessibility standards</li>
+    </ul>
+  </section>
+
+  <!-- What You'll Learn -->
+  <section class="container">
+    <h2 class="section-title">What You'll Learn</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Design Thinking</h5>
+            <p class="card-text">Learn how to empathize with users, define problems, ideate solutions, and prototype effectively.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Wireframing & Prototyping</h5>
+            <p class="card-text">Build low-fidelity and high-fidelity prototypes using industry-standard tools like Figma and Adobe XD.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enrollment Section -->
+  <section class="container my-5" id="enroll">
+    <h2 class="section-title">Enroll Now</h2>
+    <form id="enrollForm">
+      <div class="mb-3">
+        <label for="fullName" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="fullName" required>
+      </div>
+      <div class="mb-3">
+        <label for="emailAddress" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="emailAddress" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Why are you interested in UI/UX?</label>
+        <textarea class="form-control" id="message" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Registration</button>
+    </form>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="alert alert-success mt-4 d-none" role="alert">
+      🎉 You have enrolled successfully! We'll contact you soon.
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-black text-center py-3">
+    &copy; 2025 EduTech Academy. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Enrollment Confirmation Script -->
+  <script>
+    document.getElementById("enrollForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("successMessage").classList.remove("d-none");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

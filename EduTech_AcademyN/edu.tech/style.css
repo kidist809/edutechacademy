@@ -1,0 +1,123 @@
+/* General Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background-image: url("./welcome-background.jpg"); /* Make sure file exists */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Feature Cards */
+.feature-card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+/* Course Cards */
+.course-card:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Footer */
+footer a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+form input, form textarea {
+  border-radius: 0.375rem;
+}
+
+/* Progress Bar */
+.progress {
+  height: 25px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+/* Make progress bar taller and bold */
+.progress {
+  height: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* Card spacing and hover effect */
+.card {
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Mission section image */
+img {
+  border-radius: 8px;
+}
+
+
+/* Ensure all card images are same height and cropped nicely */
+.card-img-top {
+  width: 100%;
+  height: 200px;        /* Adjust to taste (150-250px common) */
+  object-fit: cover;    /* Keeps aspect ratio and crops overflow */
+  object-position: center;
+}
+
+/* Optional: tidy up card layout so buttons align at bottom */
+.course-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Slight visual polish */
+.course-card .card-title {
+  margin-bottom: .5rem;
+  font-size: 1.125rem;
+}
+.course-card .card-text {
+  flex: 0 0 auto;
+  margin-bottom: 1rem;
+}
+
+/* Responsive tweaks: smaller image on very small screens */
+@media (max-width: 420px) {
+  .card-img-top {
+    height: 140px;
+  }
+}
+
+/* keep map and cards comfortable */
+.ratio {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card .card-title {
+  font-size: 1.125rem;
+}
+
+/* small tweak for the footer on dark theme pages */
+footer {
+  background: #f8f9fa;
+}
+
+
+.navbar * {
+  position: relative;
+  z-index: 1;
+}

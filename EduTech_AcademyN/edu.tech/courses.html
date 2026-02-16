@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses - EduTech Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">EduTech Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Course Cards (6) -->
+  <div class="container my-5">
+    <h2 class="mb-4 text-center">Our Courses</h2>
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./responsive.png"
+               class="card-img-top"
+               alt="Responsive Web Design"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Responsive Web Design</h5>
+            <p class="card-text">Create mobile-friendly websites using HTML, CSS, and Bootstrap.</p>
+            <a href="responsive-design.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./python.png"
+               class="card-img-top"
+               alt="Python Programming"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Python Programming</h5>
+            <p class="card-text">Learn Python from basics to advanced with hands-on projects.</p>
+            <a href="python-programming.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./js.png"
+               class="card-img-top"
+               alt="JavaScript Fundamentals"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">JavaScript Fundamentals</h5>
+            <p class="card-text">Master the language of the web: DOM, ES6+, and async programming.</p>
+            <a href="javascript-fundamentals.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./dataanalytics.png"
+               class="card-img-top"
+               alt="Data Analysis with Excel"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Data Analysis with Excel</h5>
+            <p class="card-text">Analyze and visualize data using Excel tools and formulas.</p>
+            <a href="data-analysis-excel.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./uiux.png"
+               class="card-img-top"
+               alt="UI/UX Design Principles"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">UI/UX Design Principles</h5>
+            <p class="card-text">Design intuitive interfaces using Figma and design systems.</p>
+            <a href="ui-ux-design.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card course-card h-100 shadow-sm">
+          <img src="./datascience.png"
+               class="card-img-top"
+               alt="Intro to Data Science"
+               loading="lazy"
+               onerror="this.onerror=null;this.src='EduTech_Academy/placeholder.jpg'">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Intro to Data Science</h5>
+            <p class="card-text">Get started with data cleaning, visualization, and ML basics.</p>
+            <a href="data-science-intro.html" class="btn btn-outline-primary mt-auto">Enroll</a>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- /.row -->
+  </div> <!-- /.container -->
+
+  <footer class="text-center py-3 mt-5" 
+          style="background-image: url('EduTech_Academy/welcome-background.jpg'); background-size: cover; background-position: center; height: 20vh;">
+    <div>
+      <a href="https://www.facebook.com/yourusername" class="text-black me-3" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.telegram.com/@K_anasimon" class="text-black me-3" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="https://www.instagram.com/yourusername" class="text-black" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+    <p class="mb-0">&copy; 2025 EduTech Academy. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

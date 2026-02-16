@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Science Intro | EduTech Academy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    .hero {
+      background: url('EduTech_Academy/data-science-banner.jpg') center/cover no-repeat;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .section-title {
+      margin-top: 60px;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Introduction to Data Science</h1>
+      <p class="lead">Explore the world of data and learn how to extract insights that drive decisions.</p>
+      <a href="#enroll" class="btn btn-light btn-lg mt-3">Enroll Now</a>
+    </div>
+  </section>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark"
+    style="background: url('images/nav-bg.jpg') no-repeat center center; background-size: cover;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">EduTech Academy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Course Overview -->
+  <section class="container">
+    <h2 class="section-title">Course Overview</h2>
+    <p>This beginner-friendly course introduces you to the fundamentals of data science. You'll learn how to collect, clean, analyze, and visualize data using popular tools and techniques.</p>
+    <ul>
+      <li>Understand the data science workflow</li>
+      <li>Use Python and libraries like Pandas and Matplotlib</li>
+      <li>Clean and preprocess datasets</li>
+      <li>Perform exploratory data analysis</li>
+      <li>Build simple predictive models</li>
+    </ul>
+  </section>
+
+  <!-- What You'll Learn -->
+  <section class="container">
+    <h2 class="section-title">What You'll Learn</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Data Analysis</h5>
+            <p class="card-text">Learn how to explore and summarize data to uncover patterns and trends.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Visualization & Modeling</h5>
+            <p class="card-text">Create charts and build basic models to communicate insights and make predictions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enrollment Section -->
+  <section class="container my-5" id="enroll">
+    <h2 class="section-title">Enroll Now</h2>
+    <form id="enrollForm">
+      <div class="mb-3">
+        <label for="fullName" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="fullName" required />
+      </div>
+      <div class="mb-3">
+        <label for="emailAddress" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="emailAddress" required />
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Why are you interested in Data Science?</label>
+        <textarea class="form-control" id="message" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Registration</button>
+    </form>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="alert alert-success mt-4 d-none" role="alert">
+      🎉 You have enrolled successfully! We'll contact you soon.
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-black text-center py-3">
+    &copy; 2025 EduTech Academy. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Enrollment Confirmation Script -->
+  <script>
+    document.getElementById("enrollForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("successMessage").classList.remove("d-none");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
